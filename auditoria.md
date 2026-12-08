@@ -1,6 +1,6 @@
 # Auditoria dos sites
 
-Última execução: 30/11/2026, 21:54
+Última execução: 07/12/2026, 22:09
 
 ## Agência Gota
 
@@ -108,6 +108,7 @@ https://paxvidams.com.br
 
 - HSTS sem includeSubDomains
 - script-src com 'unsafe-inline', que enfraquece a proteção contra XSS. Saída é CSP com nonce
+- X-Powered-By expõe a stack (Next.js)
 - DMARC em p=none: só observa, não bloqueia. Subir para quarantine depois de conferir os relatórios
 
 ## Dr. Pedro Barreto
