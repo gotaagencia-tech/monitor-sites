@@ -23,6 +23,10 @@ Manda WhatsApp **só quando encontra problema grave**. Semana limpa não gera me
 - **Dependência vulnerável**: `npm audit` precisa do repositório do site, não do domínio. Isso fica com o Dependabot em cada repositório de cliente.
 - **Core Web Vitals de campo**: precisa de volume de visita real, que os sites dos clientes ainda não têm.
 
+## 3. Avisos de medição parada dos painéis (`medicao.mjs`, junto com o monitor)
+
+A coleta diária dos painéis de SEO (repo `agencia-gota-site`, `paineis/medicao.py`) confere se o GA4 ou o Search Console de algum cliente parou de medir e publica a fila em `agenciagota.com.br/planos/medicao-avisos.json`. A cada 5 minutos este script lê a fila e manda no WhatsApp cada aviso uma vez só (ids enviados em `medicao_enviados.json`), com os mesmos segredos do CallMeBot. A decisão de quando avisar (só na mudança de estado e um lembrete por semana) fica nos painéis.
+
 ## Configuração
 
 - Lista de sites: secret `SITES`, um por linha no formato `Nome|https://endereco`.
