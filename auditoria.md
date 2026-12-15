@@ -1,6 +1,6 @@
 # Auditoria dos sites
 
-Última execução: 07/12/2026, 22:09
+Última execução: 15/12/2026, 06:23
 
 ## Agência Gota
 
@@ -85,7 +85,6 @@ https://dracamilainsuela.com.br
 - HSTS sem includeSubDomains
 - Sem Permissions-Policy
 - Meta description com 203 caracteres, fora da faixa de 80 a 165
-- DMARC em p=none: só observa, não bloqueia. Subir para quarantine depois de conferir os relatórios
 
 ## Dra. Laura Terra
 
